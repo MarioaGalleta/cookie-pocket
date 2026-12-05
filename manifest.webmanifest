@@ -1,0 +1,2 @@
+{"name":"Cookie Pocket","short_name":"Cookie Pocket","start_url":"./","scope":"./","display":"standalone","background_color":"#101a6b","theme_color":"#101a6b",
+"icons":[{"src":"icons/icon-180.png","sizes":"180x180","type":"image/png"},{"src":"icons/icon-512.png","sizes":"512x512","type":"image/png"}]}
